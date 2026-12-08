@@ -15,6 +15,8 @@ between the two pages.
 I trained Python models to identify potentially fraudulent job postings
 using about 18,000 listings. I compared the models using precision,
 recall, F1 score, and accuracy.
+[View the project code] (https://github.com/nabujbarah/fake-job-posting-detection.git)
+
 
 ## Package Delivery Routing
 I built a Python program that routes package deliveries, tracks mileage,
