@@ -9,6 +9,7 @@ These projects cover web development, data structures, and machine learning.
 I customized a Java and Spring inventory app for a curly hair and styling
 shop. I updated the inventory screen and added an About page with navigation
 between the two pages.
+[View the project code](https://github.com/nabujbarah/spring-inventory-app) 
 
 ## Fake Job Posting Detection
 I trained Python models to identify potentially fraudulent job postings
