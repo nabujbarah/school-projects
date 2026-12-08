@@ -26,3 +26,4 @@ and lets users look up a package’s status at a specific time.
 ## Air Quality Health Risk Prediction
 I used air quality and weather data to predict health risk scores,
 then compared the performance of the baseline and tuned models.
+[View the project code](https://github.com/nabujbarah/air-quality-health-risk)
